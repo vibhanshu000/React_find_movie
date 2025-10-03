@@ -1,0 +1,33 @@
+
+.movie-card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+   
+}
+.each-card{
+    margin-top: 20px;
+}
+/* App.css */
+.light-mode {
+  background-color: white;
+  color: black;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.container {
+    
+    height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+ 
+}
+.btn{
+   margin-left: 10px;
+}
+
